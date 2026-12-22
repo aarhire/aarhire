@@ -23,6 +23,6 @@ Junior software developer specialising in AI and Big Data (Cádiz, Spain). I bui
 
 - DAM — Higher Technician in Multiplatform Application Development (2023–2025)
 - Specialisation in AI and Big Data, in progress (2026–2027)
-- English: B1 course in progress, preparing for the B2 exam (May/June); comfortable reading and writing technical English
+- English: preparing for the B2 exam (May/June); comfortable reading and writing technical English
 
 📫 [LinkedIn](https://www.linkedin.com/in/adrián-arhire-gallardo-89102b348)
